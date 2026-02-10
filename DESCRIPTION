@@ -1,0 +1,15 @@
+Package: RWECopulas
+Title: Rolling Window Estimation for Bivariate Copulas.
+Version: 0.0.0.9000
+Authors@R: 
+    person("Luca", "Cerasoli", , "luca.cerasoli@univ-amu.fr", role = c("aut", "cre"))
+Description: This package allows the user to easily estimate dynamic data-driven copulas through Rolling Window Estimation. This method provides near real-time assessment of evolving dependence patterns.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    copula,
+    parallel,
+    stats,
+    VineCopula
